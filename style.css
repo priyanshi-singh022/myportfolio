@@ -720,6 +720,7 @@ textarea:focus {
         color: #000;
         font-weight: 400;
         font-style: normal;
+        box-shadow: none;
     }
 
     #hero h1 {
