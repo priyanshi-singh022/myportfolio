@@ -281,6 +281,7 @@ h2 {
 }
 
 /* PROJECTS GRID */
+/* PROJECTS GRID */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
@@ -323,6 +324,40 @@ h2 {
   margin-bottom: 6px;
   font-size: 14px;
 }
+
+/* RESPONSIVE — Tablet */
+@media (max-width: 900px) {
+  .projects-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+  }
+
+  .project-card {
+    padding: 25px;
+  }
+}
+
+/* RESPONSIVE — Mobile */
+@media (max-width: 600px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .project-card {
+    padding: 22px;
+  }
+
+  .project-card h3 {
+    font-size: 16px;
+  }
+
+  .project-card p,
+  .project-card ul li {
+    font-size: 13.5px;
+  }
+}
+
 
 
 /* skills section */
@@ -704,6 +739,11 @@ textarea:focus {
     .cert-card {
         padding: 16px;
     }
+
+    #aboutme {
+    padding: 20px;
+    max-width: 1000px;
+}
 }
 
 
@@ -784,6 +824,7 @@ textarea:focus {
         font-size: 14px;
     }
 
+    
 }
 
 
